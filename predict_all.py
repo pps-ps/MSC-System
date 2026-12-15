@@ -9,11 +9,11 @@ from ultralytics import YOLO
 from src.model import KneePoseModel
 
 # ================= ⚙️ 路径配置 =================
-PROJECT_ROOT = r"C:\Users\Administrator\Desktop\pose_project"
-YOLO_PATH = os.path.join(PROJECT_ROOT, "11nbest.pt")
-HRNET_PATH = os.path.join(PROJECT_ROOT, "newbest_model.pth")
-INPUT_FOLDER = os.path.join(PROJECT_ROOT, "predict")
-OUTPUT_FOLDER = os.path.join(INPUT_FOLDER, "results_with_scale")
+PROJECT_ROOT = 
+YOLO_PATH = 
+HRNET_PATH =
+INPUT_FOLDER =
+OUTPUT_FOLDER = 
 os.makedirs(OUTPUT_FOLDER, exist_ok=True)
 
 DEVICE = 'cuda' if torch.cuda.is_available() else 'cpu'

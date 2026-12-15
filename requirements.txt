@@ -1,0 +1,8 @@
+torch>=1.11.0
+torchvision
+timm
+albumentations
+opencv-python-headless
+tensorboard
+tqdm
+scikit-learn

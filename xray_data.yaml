@@ -1,0 +1,13 @@
+# 训练集和验证集的相对路径
+train: images/train
+val: images/val
+# test: images/test  # 如果有测试集可以加上，没有就注释掉
+
+# 类别数量
+nc: 3
+
+# 类别名称 (必须和标签里的 0,1,2 对应)
+names:
+  0: kuan
+  1: xi
+  2: huai

@@ -51,9 +51,9 @@ class KneePoseModel(nn.Module):
                                             kernel_size=original_layer.kernel_size,
                                             stride=original_layer.stride,
                                             padding=original_layer.padding)
-            # print("✨ [模型结构] 采用创新层：已启用 CoordConv 替换输入首层")
+
         else:
-            # print("✨ [模型结构] 消融实验：使用 HRNet 原始的 Vanilla Conv2d 提取特征")
+
             pass
 
         # 3. 生成预测头
